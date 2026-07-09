@@ -1,0 +1,20 @@
+{
+  "open_loop_poles": [
+    "(-3.5017852589786256+0j)",
+    "(3.501785258978625+0j)"
+  ],
+  "open_loop_unstable": true,
+  "closed_loop_poles": [
+    "(-9.96819848851564+0j)",
+    "(-2.5318015114843586+0j)"
+  ],
+  "closed_loop_stable": true,
+  "initial_angle_rad": 0.25,
+  "final_angle_abs_rad": 8.470519041034145e-08,
+  "settling_time_2pct_s": 1.6620000000000001,
+  "unity_fb_closed_loop_den": [
+    1.0,
+    10.0
+  ],
+  "unity_fb_dc_gain": 0.9
+}

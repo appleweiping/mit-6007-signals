@@ -1,0 +1,7 @@
+{
+  "dt_convolution_max_abs_err_vs_numpy": 2.6645352591003757e-15,
+  "ct_rect_conv_triangle_max_abs_err": 0.0010000000000002784,
+  "ct_triangle_peak": 0.999,
+  "exp_system_step_max_abs_err": 0.001,
+  "diffeq_impulse_max_abs_err_vs_lfilter": 0.0
+}

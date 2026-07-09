@@ -1,0 +1,7 @@
+{
+  "dtfs_reconstruction_max_abs_err": 4.440892098500626e-16,
+  "dtfs_parseval_power_time": 0.6649999999999998,
+  "dtfs_parseval_power_freq": 0.6649999999999998,
+  "dtfs_parseval_rel_err": 0.0,
+  "dtft_rect_vs_dirichlet_max_abs_err": 2.146721528093103e-15
+}

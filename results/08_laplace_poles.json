@@ -1,0 +1,43 @@
+{
+  "second_order_overshoot_max_abs_err": 8.921533778405433e-07,
+  "second_order_peaktime_max_abs_err": 0.0009202431949122403,
+  "overshoot_table": [
+    {
+      "zeta": 0.1,
+      "overshoot_meas": 0.7292473232869867,
+      "overshoot_theory": 0.7292476142876709,
+      "tpeak_meas": 1.5782630438406402,
+      "tpeak_theory": 1.5787097084991382
+    },
+    {
+      "zeta": 0.2,
+      "overshoot_meas": 0.5266197071769252,
+      "overshoot_theory": 0.526620599330303,
+      "tpeak_meas": 1.6022670445074179,
+      "tpeak_theory": 1.60318728770233
+    },
+    {
+      "zeta": 0.3,
+      "overshoot_meas": 0.3723260042915475,
+      "overshoot_theory": 0.3723261049265864,
+      "tpeak_meas": 1.6462743790631773,
+      "tpeak_theory": 1.646641970957577
+    },
+    {
+      "zeta": 0.5,
+      "overshoot_meas": 0.16303345234495303,
+      "overshoot_theory": 0.16303353482158048,
+      "tpeak_meas": 1.8143023837306218,
+      "tpeak_theory": 1.8137993642342178
+    },
+    {
+      "zeta": 0.7,
+      "overshoot_meas": 0.045987849675114933,
+      "overshoot_theory": 0.04598791026026775,
+      "tpeak_meas": 2.200366727787965,
+      "tpeak_theory": 2.199554812475247
+    }
+  ],
+  "stable_example_is_stable": true,
+  "unstable_example_is_stable": false
+}

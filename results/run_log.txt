@@ -1,0 +1,122 @@
+# MIT 6.007 Signals & Systems -- full verification run
+# generated: 2026年07月 9日  8:00:25
+# python: Python 3.11.2
+
+==================== PYTEST ====================
+................................................................         [100%]
+64 passed in 26.55s
+
+==================== DEMO 01_convolution_lti ====================
+  [figure] results\figures\01_convolution_lti.png
+  [metrics] results\01_convolution_lti.json
+  dt_convolution_max_abs_err_vs_numpy: 2.6645352591003757e-15
+  ct_rect_conv_triangle_max_abs_err: 0.0010000000000002784
+  ct_triangle_peak: 0.999
+  exp_system_step_max_abs_err: 0.001
+  diffeq_impulse_max_abs_err_vs_lfilter: 0.0
+
+==================== DEMO 02_ct_fourier_series ====================
+  [figure] results\figures\02_ct_fourier_series.png
+  [metrics] results\02_ct_fourier_series.json
+  ctfs_coeff_max_abs_err_vs_analytic: 5.000010424812719e-05
+  a0_dc: 0.5
+  ctfs_rms_error_by_N: {'1': 0.1752921515078197, '3': 0.09815949710842416, '7': 0.047299276241952445, '15': 0.0307673365867446, '31': 0.015024082307182383, '63': 0.00740429719011095}
+  ctfs_rms_decreasing: True
+  gibbs_overshoot_fraction: 0.08949403894977781
+  parseval_power_time: 0.5
+  parseval_power_freq: 0.49994933941240055
+  parseval_rel_err: 0.0001013211751988985
+
+==================== DEMO 03_ct_fourier_transform ====================
+  [figure] results\figures\03_ct_fourier_transform.png
+  [metrics] results\03_ct_fourier_transform.json
+  rect_ctft_max_abs_err: 0.004000514082158338
+  exp_ctft_max_abs_err: 0.0020017393392689252
+  timeshift_magnitude_max_abs_err: 1.8665624601510444e-15
+  timeshift_property_max_abs_err: 3.4710078519584773e-15
+  convolution_theorem_max_abs_err: 5.545721805251953e-13
+
+==================== DEMO 04_dt_fourier ====================
+  [figure] results\figures\04_dt_fourier.png
+  [metrics] results\04_dt_fourier.json
+  dtfs_reconstruction_max_abs_err: 4.440892098500626e-16
+  dtfs_parseval_power_time: 0.6649999999999998
+  dtfs_parseval_power_freq: 0.6649999999999998
+  dtfs_parseval_rel_err: 0.0
+  dtft_rect_vs_dirichlet_max_abs_err: 2.146721528093103e-15
+
+==================== DEMO 05_filtering ====================
+  [figure] results\figures\05_filtering.png
+  [metrics] results\05_filtering.json
+  moving_avg_freqresp_max_abs_err_vs_freqz: 5.353751245373942e-16
+  moving_avg_dc_gain: 1.0
+  interferer_60hz_attenuation_dB: 56.47184909714311
+
+==================== DEMO 06_modulation ====================
+  [figure] results\figures\06_modulation.png
+  [metrics] results\06_modulation.json
+  dsb_coherent_recovery_nrmse: 0.0027150033040945136
+  dsb_recovery_gain: 1.0064973732537985
+  am_envelope_recovery_nrmse: 0.0027150092295621124
+  dsb_occupied_bw_hz: 280.0
+  ssb_occupied_bw_hz: 80.0
+
+==================== DEMO 07_sampling_aliasing ====================
+  [figure] results\figures\07_sampling_aliasing.png
+  [metrics] results\07_sampling_aliasing.json
+  alias_prediction_max_abs_err_hz: 0.0
+  sinc_recon_rmse_above_nyquist: 0.0035572621523571784
+  undersampled_alias_hz: 8.0
+  undersampled_rmse_vs_true: 1.0049060153565814
+  undersampled_recon_peak_hz: 8.1229687499998
+  undersampled_recon_matches_alias: True
+  alias_table (f0 -> predicted / observed):
+     10.0 ->  10.0 /  10.0
+     30.0 ->  30.0 /  30.0
+     45.0 ->  45.0 /  45.0
+     55.0 ->  45.0 /  45.0
+     70.0 ->  30.0 /  30.0
+     90.0 ->  10.0 /  10.0
+    110.0 ->  10.0 /  10.0
+    130.0 ->  30.0 /  30.0
+    190.0 ->  10.0 /  10.0
+
+==================== DEMO 08_laplace_poles ====================
+  [figure] results\figures\08_laplace_poles.png
+  [metrics] results\08_laplace_poles.json
+  second_order_overshoot_max_abs_err: 8.921533778405433e-07
+  second_order_peaktime_max_abs_err: 0.0009202431949122403
+  stable_example_is_stable: True
+  unstable_example_is_stable: False
+  overshoot table (zeta: meas/theory):
+    zeta=0.1: OS 0.7292/0.7292  tp 1.5783/1.5787
+    zeta=0.2: OS 0.5266/0.5266  tp 1.6023/1.6032
+    zeta=0.3: OS 0.3723/0.3723  tp 1.6463/1.6466
+    zeta=0.5: OS 0.1630/0.1630  tp 1.8143/1.8138
+    zeta=0.7: OS 0.0460/0.0460  tp 2.2004/2.1996
+
+==================== DEMO 09_ztransform ====================
+  [figure] results\figures\09_ztransform.png
+  [metrics] results\09_ztransform.json
+  butterworth_mag2_max_abs_err: 1.2212453270876722e-15
+  butterworth_mag2_at_cutoff: 0.5010007492474662
+  digital_butter_is_stable: True
+  max_pole_radius: 0.8005586254707403
+  digital_minus3dB_freq_hz: 0.96923828125
+  digital_prewarp_predicted_hz: 0.9689219161395485
+  digital_cutoff_pred_err_hz: 0.00031636511045152194
+
+==================== DEMO 10_feedback_pendulum ====================
+  [figure] results\figures\10_feedback_pendulum.png
+  [metrics] results\10_feedback_pendulum.json
+  open_loop_poles: ['(-3.5017852589786256+0j)', '(3.501785258978625+0j)']
+  open_loop_unstable: True
+  closed_loop_poles: ['(-9.96819848851564+0j)', '(-2.5318015114843586+0j)']
+  closed_loop_stable: True
+  initial_angle_rad: 0.25
+  final_angle_abs_rad: 8.470519041034145e-08
+  settling_time_2pct_s: 1.6620000000000001
+  unity_fb_closed_loop_den: [1.0, 10.0]
+  unity_fb_dc_gain: 0.9
+
+==================== DONE ====================

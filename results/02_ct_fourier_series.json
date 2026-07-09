@@ -1,0 +1,17 @@
+{
+  "ctfs_coeff_max_abs_err_vs_analytic": 5.000010424812719e-05,
+  "a0_dc": 0.5,
+  "ctfs_rms_error_by_N": {
+    "1": 0.1752921515078197,
+    "3": 0.09815949710842416,
+    "7": 0.047299276241952445,
+    "15": 0.0307673365867446,
+    "31": 0.015024082307182383,
+    "63": 0.00740429719011095
+  },
+  "ctfs_rms_decreasing": true,
+  "gibbs_overshoot_fraction": 0.08949403894977781,
+  "parseval_power_time": 0.5,
+  "parseval_power_freq": 0.49994933941240055,
+  "parseval_rel_err": 0.0001013211751988985
+}

@@ -1,0 +1,7 @@
+{
+  "dsb_coherent_recovery_nrmse": 0.0027150033040945136,
+  "dsb_recovery_gain": 1.0064973732537985,
+  "am_envelope_recovery_nrmse": 0.0027150092295621124,
+  "dsb_occupied_bw_hz": 280.0,
+  "ssb_occupied_bw_hz": 80.0
+}

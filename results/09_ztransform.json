@@ -1,0 +1,9 @@
+{
+  "butterworth_mag2_max_abs_err": 1.2212453270876722e-15,
+  "butterworth_mag2_at_cutoff": 0.5010007492474662,
+  "digital_butter_is_stable": true,
+  "max_pole_radius": 0.8005586254707403,
+  "digital_minus3dB_freq_hz": 0.96923828125,
+  "digital_prewarp_predicted_hz": 0.9689219161395485,
+  "digital_cutoff_pred_err_hz": 0.00031636511045152194
+}

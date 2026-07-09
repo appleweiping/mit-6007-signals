@@ -1,0 +1,7 @@
+{
+  "rect_ctft_max_abs_err": 0.004000514082158338,
+  "exp_ctft_max_abs_err": 0.0020017393392689252,
+  "timeshift_magnitude_max_abs_err": 1.8665624601510444e-15,
+  "timeshift_property_max_abs_err": 3.4710078519584773e-15,
+  "convolution_theorem_max_abs_err": 5.545721805251953e-13
+}
