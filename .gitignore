@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments (we use the shared D:\Project\_csdiy\.venv-ml)
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large data / caches (download at runtime if ever needed)
+data/
+*.npz
+*.wav
+
+# Keep results/ (figures + metrics + run log) tracked as evidence.

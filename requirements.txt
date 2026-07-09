@@ -1,0 +1,6 @@
+# Runtime dependencies actually imported by this repo (versions verified on the
+# shared csdiy env, Python 3.11).
+numpy>=1.26,<3
+scipy>=1.11
+matplotlib>=3.7
+pytest>=7.4
